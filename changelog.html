@@ -12,7 +12,7 @@
 
 <link rel="preconnect" href="https://cloud.umami.is">
 <script async defer="defer" src="https://cloud.umami.is/script.js" data-website-id="9b4b4462-208a-4160-bdc3-526c4e320c9c" data-auto-track></script><link rel="stylesheet" href="/assets/css/styles.309f1394.css">
-<script src="/assets/js/runtime~main.9764a735.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.e179dbbb.js" defer="defer"></script>
 <script src="/assets/js/main.6f979876.js" defer="defer"></script>
 </head>
 <body class="navigation-with-keyboard">
@@ -25,14 +25,18 @@
 </ul>
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="v282---to-be-released">v2.8.2 - To be released<a href="#v282---to-be-released" class="hash-link" aria-label="Direct link to v2.8.2 - To be released" title="Direct link to v2.8.2 - To be released">​</a></h2>
 <ul>
+<li>feat: Downloading a sample project or restoring a backup now shows a blocking loading screen with elapsed time, so the app no longer looks frozen while large projects with attachments are imported.</li>
 <li>fix: The script player now uses <code>[expression]</code> annotations for actor expressions, keeps <code>[#speechTag]</code> tags out of the spoken text, and shows both in the meta box.</li>
 <li>feat: Script player actor portraits are larger and scale with the window size.</li>
+<li>fix: Canvas edges are now always visible, including in read-only mode, and edge labels render on the canvas.</li>
+<li>feat: Canvas edge labels can now be edited inline: double-click an edge, or use the pencil shown on hover. Selected edges are highlighted, Enter saves, and clearing the text removes the label.</li>
+<li>fix: Selected Canvas edges can now be deleted with Delete or the trash button shown on the selected edge, and deleting is disabled while the canvas is read-only.</li>
 </ul>
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="v281---2026-11-29">v2.8.1 - 2026-11-29<a href="#v281---2026-11-29" class="hash-link" aria-label="Direct link to v2.8.1 - 2026-11-29" title="Direct link to v2.8.1 - 2026-11-29">​</a></h2>
 <ul>
 <li>fix: The app no longer fails to start with a &quot;Cannot find module&quot; error after installing v2.8.0. If Drafft would not open since updating, install this version.</li>
 </ul>
-<h2 class="anchor anchorWithStickyNavbar_LWe7" id="v280---2026-11-27">v2.8.0 - 2026-11-27<a href="#v280---2026-11-27" class="hash-link" aria-label="Direct link to v2.8.0 - 2026-11-27" title="Direct link to v2.8.0 - 2026-11-27">  ​</a></h2>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="v280---2026-11-27">v2.8.0 - 2026-11-27<a href="#v280---2026-11-27" class="hash-link" aria-label="Direct link to v2.8.0 - 2026-11-27" title="Direct link to v2.8.0 - 2026-11-27">​</a></h2>
 <ul>
 <li>feat: (preview) The local API can now create, read, and delete attachments. Upload from base64 JSON or multipart, download the raw file with <code>ETag</code> support, and delete with a revision check. <a href="https://drafft.dev/docs/reference/api#attachments" target="_blank" rel="noopener noreferrer">Read the docs</a></li>
 <li>fix: (preview) Reading a document with <code>include=attachments</code> now returns attachment metadata (<code>content_type</code>, <code>length</code>, <code>digest</code>) instead of an unusable response. Use <code>GET /v1/attachments/:id</code> for the binary.</li>
