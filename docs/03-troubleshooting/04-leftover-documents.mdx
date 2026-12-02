@@ -1,0 +1,22 @@
+---
+title: Leftover Documents After Deleting a Folder
+description: What to do when documents reappear, cannot be deleted, or cannot be added after deleting a folder.
+---
+
+# Leftover Documents After Deleting a Folder
+
+After deleting a folder, a document that used to live inside it can come back at the top level of the same section, and deleting or moving it may fail with an error.
+
+## Why this happens
+
+Older versions of Drafft could leave documents linked to a folder after the folder was deleted. Duplicated documents created inside a folder could also be displayed in the folder without being fully registered as part of it, so deleting the folder skipped them. The app now surfaces these leftovers instead of hiding them, which is why they appear at the top level of the tree.
+
+## What to do
+
+1. Update Drafft to the latest version.
+2. Open the affected section and delete or move the leftover documents. Dragging them into a folder, or deleting them, works again after updating.
+3. If you add a new document while a leftover document is selected, the app now places it at the top level and shows a message instead of failing silently.
+
+Existing leftovers are not removed automatically, because they are real documents and may contain work you still need.
+
+If the problem continues after updating, collect a support log from the **Error Log** tab on the **Help** page and share it with support.
