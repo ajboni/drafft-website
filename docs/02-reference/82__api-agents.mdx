@@ -19,7 +19,7 @@ This page is written as instructions, not reference tables. For fields and schem
 GET /v1/ready
 ```
 
-If `dbLoaded` is false, ask the user to open a project. If `searchReady` is false, wait before searching. If `writesReady` is false, wait or ask the user to enable the write API.
+If `dbLoaded` is false, ask the user to open a project. If `searchReady` is false, call `GET /v1/search` once to start indexing, then retry while it returns `425`. If `writesReady` is false, wait or ask the user to enable the write API.
 
 ## First calls
 

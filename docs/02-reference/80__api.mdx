@@ -69,7 +69,7 @@ Returns the current readiness flags:
 }
 ```
 
-`searchReady` is `false` while the search index is being built. `GET /v1/search` returns `425` until it is ready.
+`searchReady` is `false` until the search index has been built. Search is built on demand: the first `GET /v1/search` starts indexing in the background and returns `425`; retry until it succeeds. `ready` and `writesReady` do not wait for the search index.
 
 ### Project info
 
