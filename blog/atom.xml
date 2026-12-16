@@ -877,7 +877,7 @@
         <updated>2025-04-28T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Drafft empowers you to create interactive narratives, dialogue trees, and CYOA experiences without technical limits. Visualize your story. Export your data. Build your vision — anywhere.]]></summary>
         <content type="html"><![CDATA[<p>Creating compelling Choose Your Own Adventure (CYOA) games and managing complex dialogue trees can be both exciting and challenging. Whether you're crafting your first interactive story or you're a seasoned CYOA developer, choosing the right development tool is crucial. Enter <strong>Drafft</strong> — a platform designed specifically for narrative-first creators and interactive storytelling.</p>
-<p><img decoding="async" loading="lazy" alt="Dialogue Tree Creator" src="https://drafft.dev/assets/images/dialogue-tree-editor-01-dca7722a66be99f65c8f7e2e0410a505.webp" width="1915" height="1046" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="Dialogue Tree Creator" src="https://drafft.dev/assets/images/dialogue-tree-editor-01-5ca081c3ff7a5094d833339dde34acca.webp" width="1919" height="1078" class="img_ev3q"></p>
 <!-- -->
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="streamlined-cyoa-development">Streamlined CYOA Development<a href="https://drafft.dev/blog/ultimate-cyoa-creation-tool-drafft#streamlined-cyoa-development" class="hash-link" aria-label="Direct link to Streamlined CYOA Development" title="Direct link to Streamlined CYOA Development">​</a></h2>
 <p>Unlike traditional game development tools, Drafft eliminates coding barriers that interrupt the creative flow. Story creators can focus on what matters most: crafting compelling narratives and meaningful choices. Our intuitive visual editor makes it easy to map out branching storylines and stay organized without getting lost in technical complexities.</p>
@@ -1622,7 +1622,7 @@
 <li><strong>Zero collaboration</strong>: Git merges for dialogue trees? <em>Shudder</em>.</li>
 </ul>
 <hr>
-<p><img decoding="async" loading="lazy" alt="script-editor" src="https://drafft.dev/assets/images/scripts-01-7447d1199b51beb9207d5eeb502846a5.webp" width="1881" height="962" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="script-editor" src="https://drafft.dev/assets/images/scripts-01-f97100db1cc2f3f65260a2d4d2277523.webp" width="1919" height="1078" class="img_ev3q"></p>
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="why-i-built-drafft">Why I Built Drafft<a href="https://drafft.dev/blog/how-i-solved-game-dev-headaches-built-drafft#why-i-built-drafft" class="hash-link" aria-label="Direct link to Why I Built Drafft" title="Direct link to Why I Built Drafft">​</a></h2>
 <h3 class="anchor anchorWithStickyNavbar_LWe7" id="the-final-straw-expensive-tools-for-indie-teams">The Final Straw: Expensive Tools for Indie Teams<a href="https://drafft.dev/blog/how-i-solved-game-dev-headaches-built-drafft#the-final-straw-expensive-tools-for-indie-teams" class="hash-link" aria-label="Direct link to The Final Straw: Expensive Tools for Indie Teams" title="Direct link to The Final Straw: Expensive Tools for Indie Teams">​</a></h3>
 <p>When I realized I needed a better solution, I looked at tools like <strong>Articy<!-- -->:Draft</strong>. It had some great features, but:</p>
