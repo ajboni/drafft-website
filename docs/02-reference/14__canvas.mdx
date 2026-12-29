@@ -19,13 +19,41 @@ Canvas is an early visual workspace intended for free-form node-based authoring 
 
 - Early node/edge workflow exists
 - Note-style node support is available
+- Link nodes can point to other documents and show a preview
 - Editing behavior and schema are still evolving
 
 ## Editing
 
 - **Edge labels:** double-click an edge, or click the pencil shown when you hover it. Press Enter to save, Escape to cancel, or clear the text to remove the label.
+- **Edge style:** use the style button at the right end of the top-center Canvas toolbar. With no edge selected it sets the style for new connections (saved as a personal preference); with one or more edges selected it changes those edges. Pick a color swatch or custom color, choose solid, dashed, or dotted, or use Reset style to return to the default amber dashed look. Style changes on edges save with the document and can be undone; changing an edge style also remembers it for new connections.
 - **Delete:** select an edge, then press Delete (or Backspace) or click the trash button shown on the selected edge.
-- **Read-only documents:** labels are still shown, but editing and deleting are disabled until you lock the document for editing.
+- **Read-only documents:** labels and styles are still shown, but editing, styling, and deleting are disabled until you lock the document for editing. Link cards can still be opened by double-clicking them.
+
+## Link Nodes
+
+- **Add a Link node:** open the `+` menu at the top-left of the Canvas or right-click the Canvas, choose **Link**, then pick a document in the document picker. Cancelling the picker creates nothing, and the current Canvas is not listed in the picker.
+- **Card:** a Link card shows the linked document's type icon (hover it to see the type name), its title, and a read-only preview. Double-click the card to open the linked document in its normal tab; this also works while the Canvas is read-only and does not zoom the Canvas.
+- **Editable canvases:** use the card's **⋮** menu for **Open document** and **Change linked document…**, and the **Relink** button when the target is missing. Duplicating, deleting, copying and pasting, and undo/redo work like other nodes.
+- **Missing or failed targets:** a deleted or missing target shows **Document not found**, with **Relink** on editable canvases. A temporary load failure shows a short message and a **Retry** button, which also works on read-only canvases.
+- **Read-only canvases:** Link cards are view-only; relinking, duplicating, and deleting are disabled.
+
+## Previews
+
+:::note
+Previews are read-only snapshots and never change the previewed document. Canvas previews are still pre-alpha and may change.
+:::
+
+- **Document picker:** shows a preview for supported document types instead of an empty pane. Canvas documents show a fitted snapshot: notes appear as a title and short snippet, other nodes as labelled placeholders, and connections as simple edges. Large canvases are capped to keep the preview fast.
+- **Link cards:** a Link card shows a compact preview of the linked document:
+  - **GDD and Actor:** rendered Markdown, including tables and `:doc{#id}` document references shown as pills. A reference that cannot be loaded shows a warning and a **Retry** button.
+  - **Attachments:** images show a thumbnail; other files show a file card with the file type and size.
+  - **Grid:** a capped table, with the total row and column count when the full grid is larger.
+  - **Quest, Item, Variable, Scenario:** short summaries. Variable shows the field count and Scenario lists the changed collections instead of raw data. Very large Variable and Scenario documents show only a bounded summary.
+  - **Scene:** playlist items as stacked pills with their type icon and document name; missing or failed lookups show a warning, and failed lookups offer **Retry**.
+  - **ToDos (Kanban):** lanes with their card counts.
+  - **Dialogue:** a small static graph preview; large graphs are capped and empty or malformed dialogues fall back to a short summary.
+  - **Canvas:** a fitted snapshot of the linked Canvas.
+  - **Empty or unsupported documents:** a short message instead of an empty pane.
 
 ## Safe Usage Guidance
 
